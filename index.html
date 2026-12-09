@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sagrario Cuevas — Marketing & Public Relations</title>
+  <meta name="description" content="Portfolio of Sagrario Cuevas, a Sacramento State public relations student and Studio Art minor pursuing entry-level marketing opportunities." />
+  <style>
+    :root { --ink:#17231f; --muted:#5f6e68; --paper:#f7f3ea; --cream:#fffdf8; --sage:#b8cdbd; --coral:#e98969; --line:#d9dfd8; }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; color:var(--ink); background:var(--paper); font-family:Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; line-height:1.55; }
+    a { color:inherit; }
+    .wrap { width:min(1120px, calc(100% - 40px)); margin:auto; }
+    nav { display:flex; justify-content:space-between; align-items:center; padding:24px 0; font-size:.92rem; }
+    .mark { font-weight:800; letter-spacing:.08em; text-transform:uppercase; }
+    nav ul { display:flex; gap:24px; list-style:none; padding:0; margin:0; color:var(--muted); }
+    nav a { text-decoration:none; }
+    nav a:hover { color:var(--ink); }
+    .hero { min-height:72vh; display:grid; grid-template-columns:1.2fr .8fr; gap:48px; align-items:center; padding:60px 0 90px; }
+    .eyebrow { text-transform:uppercase; letter-spacing:.16em; font-size:.78rem; font-weight:800; color:#6b8274; }
+    h1 { font-family:Georgia, serif; font-weight:400; font-size:clamp(3.8rem, 9vw, 7.4rem); letter-spacing:-.07em; line-height:.9; margin:18px 0 28px; max-width:760px; }
+    .lead { max-width:600px; font-size:1.18rem; color:var(--muted); }
+    .actions { display:flex; gap:12px; flex-wrap:wrap; margin-top:30px; }
+    .button { display:inline-block; padding:13px 18px; border:1px solid var(--ink); border-radius:999px; text-decoration:none; font-weight:700; }
+    .button.primary { background:var(--ink); color:var(--cream); }
+    .button:hover { transform:translateY(-2px); }
+    .portrait { position:relative; min-height:430px; border-radius:48% 48% 18px 18px; background:var(--sage); overflow:hidden; }
+    .portrait:before { content:""; position:absolute; width:260px; height:260px; border-radius:50%; background:var(--coral); top:46px; left:50%; transform:translateX(-50%); }
+    .portrait:after { content:"SC"; position:absolute; inset:auto 0 28px; text-align:center; font:italic 8rem Georgia, serif; color:var(--cream); opacity:.92; }
+    section { padding:92px 0; border-top:1px solid var(--line); }
+    .section-grid { display:grid; grid-template-columns:.65fr 1.35fr; gap:60px; }
+    h2 { font:400 clamp(2.4rem, 5vw, 4.3rem)/.95 Georgia, serif; letter-spacing:-.05em; margin:0; }
+    .intro { color:var(--muted); font-size:1.08rem; max-width:620px; }
+    .cards { display:grid; grid-template-columns:repeat(2,1fr); gap:16px; }
+    .card { background:var(--cream); border:1px solid var(--line); padding:24px; min-height:190px; }
+    .card h3 { margin:0 0 10px; font-size:1.08rem; }
+    .card p { margin:0; color:var(--muted); }
+    .card .tag { display:inline-block; margin-bottom:28px; font-size:.72rem; letter-spacing:.12em; text-transform:uppercase; color:#6b8274; font-weight:800; }
+    .timeline { display:grid; gap:0; }
+    .row { display:grid; grid-template-columns:150px 1fr; gap:24px; padding:22px 0; border-bottom:1px solid var(--line); }
+    .row:first-child { border-top:1px solid var(--line); }
+    .date { color:#6b8274; font-weight:800; font-size:.9rem; }
+    .row h3 { margin:0 0 5px; font-size:1.15rem; }
+    .row p { margin:0; color:var(--muted); }
+    .contact { background:var(--ink); color:var(--cream); border-radius:20px; padding:48px; display:flex; justify-content:space-between; gap:40px; align-items:end; }
+    .contact h2 { max-width:560px; }
+    .contact .button { border-color:var(--cream); color:var(--cream); white-space:nowrap; }
+    footer { padding:28px 0 40px; color:var(--muted); font-size:.88rem; display:flex; justify-content:space-between; }
+    @media (max-width:760px) { nav ul { display:none; } .hero, .section-grid { grid-template-columns:1fr; } .hero { padding-top:35px; } .portrait { min-height:260px; } .cards { grid-template-columns:1fr; } .row { grid-template-columns:1fr; gap:4px; } .contact { display:block; padding:32px; } .contact .button { margin-top:22px; } footer { display:block; } }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <a class="mark" href="#top">Sagrario Cuevas</a>
+      <ul><li><a href="#about">About</a></li><li><a href="#work">Work</a></li><li><a href="#contact">Contact</a></li></ul>
+    </nav>
+    <main id="top">
+      <section class="hero" style="border-top:0">
+        <div>
+          <div class="eyebrow">Public relations · creative strategy · storytelling</div>
+          <h1>Making ideas feel impossible to ignore.</h1>
+          <p class="lead">I’m Sagrario, a Sacramento State public relations student with a minor in Studio Art. I’m building a career at the intersection of clear communication, memorable creative, and thoughtful audience connection.</p>
+          <div class="actions"><a class="button primary" href="#work">Explore my work</a><a class="button" href="Sagrario-Cuevas-resume-2026.pdf" download>Download résumé</a></div>
+        </div>
+        <div class="portrait" aria-label="Abstract portfolio cover graphic"></div>
+      </section>
+
+      <section id="about"><div class="section-grid"><h2>A communicator with a visual point of view.</h2><div><p class="intro">Marketing works best when strategy and craft are in the same room. My PR background helps me think about audiences, messaging, and relationships; my Studio Art minor helps me bring intention to the way a message looks, feels, and moves.</p><p class="intro">I’m currently looking for an entry-level marketing internship or opportunity where I can contribute, learn quickly, and help a team tell better stories.</p></div></div></section>
+
+      <section id="work"><div class="section-grid"><h2>Work in progress.</h2><div><p class="intro">This portfolio is ready for your strongest class projects, campaigns, social content, design work, and writing samples. Add one project per card as you build your collection.</p><div class="cards"><article class="card"><span class="tag">01 · Campaign</span><h3>Campaign strategy</h3><p>A brief, audience insight, concept, and the creative choices that brought the idea to life.</p></article><article class="card"><span class="tag">02 · Content</span><h3>Social & digital content</h3><p>Posts, captions, calendars, or short-form content that show your voice and attention to audience.</p></article><article class="card"><span class="tag">03 · Writing</span><h3>PR writing</h3><p>Press materials, pitches, feature writing, newsletters, or messaging that makes information clear.</p></article><article class="card"><span class="tag">04 · Visual</span><h3>Studio art & design</h3><p>Selected visual work that shows composition, concept development, and a distinct point of view.</p></article></div></div></div></section>
+
+      <section><div class="section-grid"><h2>Experience & education.</h2><div class="timeline"><div class="row"><div class="date">Education</div><div><h3>California State University, Sacramento</h3><p>Public Relations major · Studio Art minor</p></div></div><div class="row"><div class="date">Next chapter</div><div><h3>Marketing internship</h3><p>Seeking an entry-level opportunity to support campaigns, content, communications, and creative problem-solving.</p></div></div></div></div></section>
+
+      <section id="contact"><div class="contact"><div><div class="eyebrow" style="color:var(--sage)">Start a conversation</div><h2>Have a project, internship, or idea in mind?</h2></div><a class="button" href="#top">Add your contact link</a></div></section>
+    </main>
+    <footer><span>© 2026 Sagrario Cuevas</span><span>Built with curiosity and intention.</span></footer>
+  </div>
+</body>
+</html>
