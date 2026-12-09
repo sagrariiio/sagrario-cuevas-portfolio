@@ -67,6 +67,10 @@
     .portrait { min-height:420px; border-radius:0; background:#eaddcf; border:1px solid #d6c2b5; }
     .portrait:before { width:65%; height:78%; top:18%; left:42%; border-radius:50% 50% 0 0; transform:translateX(-50%) rotate(15deg); opacity:.7; }
     .portrait:after { content:'Sc.'; bottom:120px; font-size:110px; color:#633d3d; }
+    .intro-portrait { margin:0; }
+    .intro-portrait img { display:block; width:100%; aspect-ratio:4/5; object-fit:cover; object-position:50% 35%; border:1px solid var(--line); }
+    .intro-portrait figcaption { display:flex; justify-content:space-between; gap:16px; margin-top:14px; font-size:11px; color:var(--muted); }
+    .intro-portrait figcaption span:first-child { color:var(--accent); }
     .cover-label { position:absolute; left:24px; bottom:25px; font:26px/1.15 Georgia,serif; color:#633d3d; }
     .cover-top { position:absolute; top:22px; left:24px; font-size:10px; letter-spacing:.15em; text-transform:uppercase; }
     .strip { display:flex; justify-content:space-between; gap:20px; padding:20px 0; border-top:1px solid var(--line); font-size:10px; text-transform:uppercase; letter-spacing:.12em; color:var(--muted); }
@@ -116,7 +120,7 @@
           <p class="lead">I’m Sagrario Cuevas, a Public Relations student and Studio Art minor at Sacramento State, bringing a visual perspective to communication.</p>
           <div class="actions"><a class="button primary" href="#work">Explore my work</a><a class="button" href="Sagrario-Cuevas-resume-2026.pdf" download>Download résumé</a></div>
         </div>
-        <div class="portrait" role="img" aria-label="Abstract Sagrario Cuevas monogram artwork"><span class="cover-top">Perspective / Practice</span><span class="cover-label">Where communication<br>meets creativity.</span></div>
+        <figure class="intro-portrait"><img src="sagrario-cuevas-portrait.jpeg" alt="Sagrario Cuevas" fetchpriority="high"><figcaption><span>Hi, I’m Sagrario.</span><span>Public Relations + Studio Art</span></figcaption></figure>
       </section>
 
       <section id="about"><div class="section-grid"><h2>A communicator with a visual point of view.</h2><div><p class="intro">Marketing works best when strategy and craft are in the same room. My PR background helps me think about audiences, messaging, and relationships; my Studio Art minor helps me bring intention to the way a message looks, feels, and moves.</p><p class="intro">I’m currently looking for an entry-level marketing internship or opportunity where I can contribute, learn quickly, and help a team tell better stories.</p></div></div></section>
