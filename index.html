@@ -48,32 +48,89 @@
     .contact .button { border-color:var(--cream); color:var(--cream); white-space:nowrap; }
     footer { padding:28px 0 40px; color:var(--muted); font-size:.88rem; display:flex; justify-content:space-between; }
     @media (max-width:760px) { nav ul { display:none; } .hero, .section-grid { grid-template-columns:1fr; } .hero { padding-top:35px; } .portrait { min-height:260px; } .cards { grid-template-columns:1fr; } .row { grid-template-columns:1fr; gap:4px; } .contact { display:block; padding:32px; } .contact .button { margin-top:22px; } footer { display:block; } }
+    /* Editorial portfolio refresh */
+    :root { --ink:#342a2b; --muted:#726769; --paper:#f6f3ed; --cream:#fdfbf7; --sage:#e8c9b6; --coral:#be8a78; --line:#d9d0c8; --accent:#793d47; }
+    html { scroll-padding-top:28px; }
+    .wrap { width:min(1200px,calc(100% - 64px)); }
+    nav { padding:30px 0; border-bottom:1px solid var(--line); gap:24px; }
+    .mark { text-transform:none; letter-spacing:-.035em; font-size:18px; font-weight:600; }
+    nav ul { gap:26px; font-size:13px; }
+    .hero { min-height:auto; padding:88px 0 70px; gap:70px; grid-template-columns:1.35fr .85fr; }
+    h1 { font-size:clamp(54px,6.5vw,88px); line-height:1.04; letter-spacing:-.055em; }
+    h1 em,h2 em { color:var(--accent); font-weight:400; }
+    .eyebrow { color:var(--accent); font-size:10px; letter-spacing:.16em; }
+    .lead { font-size:17px; line-height:1.8; }
+    .button { border-radius:0; font-size:12px; font-weight:500; padding:13px 20px; transition:background .2s; }
+    .button.primary { background:var(--accent); border-color:var(--accent); }
+    .button:hover { transform:none; background:#e8d7ce; color:var(--ink); }
+    a:focus-visible { outline:3px solid var(--accent); outline-offset:5px; }
+    .portrait { min-height:420px; border-radius:0; background:#eaddcf; border:1px solid #d6c2b5; }
+    .portrait:before { width:65%; height:78%; top:18%; left:42%; border-radius:50% 50% 0 0; transform:translateX(-50%) rotate(15deg); opacity:.7; }
+    .portrait:after { content:'Sc.'; bottom:120px; font-size:110px; color:#633d3d; }
+    .cover-label { position:absolute; left:24px; bottom:25px; font:26px/1.15 Georgia,serif; color:#633d3d; }
+    .cover-top { position:absolute; top:22px; left:24px; font-size:10px; letter-spacing:.15em; text-transform:uppercase; }
+    .strip { display:flex; justify-content:space-between; gap:20px; padding:20px 0; border-top:1px solid var(--line); font-size:10px; text-transform:uppercase; letter-spacing:.12em; color:var(--muted); }
+    section { padding:80px 0; }
+    h2 { font-size:clamp(38px,4.3vw,56px); line-height:1.1; letter-spacing:-.045em; }
+    .section-head { display:flex; align-items:end; justify-content:space-between; gap:40px; margin-bottom:34px; }
+    .section-head h2 { margin-top:12px; }
+    .section-head p { max-width:350px; font-size:14px; line-height:1.8; color:var(--muted); margin:0; }
+    .photo-grid { display:grid; grid-template-columns:1.2fr .8fr .8fr; gap:22px; align-items:start; }
+    figure { margin:0; }
+    .media-slot { border:1px solid var(--line); padding:20px; display:flex; flex-direction:column; justify-content:space-between; background:#e7ded5; }
+    .photo-slot { aspect-ratio:3/4; }
+    .photo-grid figure:first-child .photo-slot { aspect-ratio:4/5; }
+    .photo-grid figure:nth-child(2) { margin-top:48px; }
+    .photo-grid figure:nth-child(2) .media-slot { background:#dedfd6; }
+    .photo-grid figure:nth-child(3) .media-slot { background:#e6d9da; }
+    .slot-top { display:flex; justify-content:space-between; gap:10px; font-size:9px; text-transform:uppercase; letter-spacing:.1em; color:#625658; }
+    .slot-center { font:italic 30px/1.2 Georgia,serif; text-align:center; color:#84736a; }
+    .slot-bottom { font-size:9px; text-transform:uppercase; letter-spacing:.12em; }
+    figcaption { display:flex; justify-content:space-between; gap:8px; font-size:12px; margin-top:14px; }
+    figcaption small { color:var(--muted); font-size:10px; }
+    .video-grid { display:grid; grid-template-columns:1fr 1fr; gap:24px; }
+    .video-slot { aspect-ratio:16/9; background:#373334; color:#e9dace; }
+    .video-slot .slot-top,.video-slot .slot-center { color:#e0cbc5; }
+    .video-grid article:nth-child(2) .media-slot { background:#65534e; }
+    .video-grid h3 { font:24px Georgia,serif; margin:20px 0 8px; }
+    .video-grid p { margin:0; color:var(--muted); font-size:13px; }
+    .contact { border-radius:0; background:var(--accent); padding:48px; }
+    .contact p { max-width:520px; font-size:14px; color:#edd9d8; }
+    .contact .button { white-space:nowrap; }
+    footer { font-size:11px; }
+    @media(max-width:760px) { .wrap{width:calc(100% - 36px)} nav{display:block}nav ul{display:flex;flex-wrap:wrap;gap:20px;margin-top:18px}.hero{grid-template-columns:1fr;padding:48px 0;gap:36px}h1{font-size:58px}.portrait{min-height:300px}.portrait:after{bottom:80px}.strip{flex-wrap:wrap;font-size:9px;gap:12px}.section-head{display:block}.section-head p{margin-top:20px}.photo-grid{grid-template-columns:1fr 1fr;gap:24px 14px}.photo-grid figure:first-child{grid-column:1/-1}.photo-grid figure:first-child .photo-slot{aspect-ratio:5/4}.photo-grid figure:nth-child(2){margin-top:0}.slot-center{font-size:24px}figcaption{display:block}figcaption small{display:block}.video-grid{grid-template-columns:1fr}section{padding:56px 0}.contact{padding:28px}.contact .button{margin-top:16px} }
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
   </style>
 </head>
 <body>
   <div class="wrap">
     <nav>
       <a class="mark" href="#top">Sagrario Cuevas</a>
-      <ul><li><a href="#about">About</a></li><li><a href="#work">Work</a></li><li><a href="#contact">Contact</a></li></ul>
+      <ul><li><a href="#work">Photo shoots</a></li><li><a href="#videos">Video</a></li><li><a href="#about">About</a></li><li><a href="#contact">Connect</a></li></ul>
     </nav>
     <main id="top">
       <section class="hero" style="border-top:0">
         <div>
-          <div class="eyebrow">Public relations · creative strategy · storytelling</div>
-          <h1>Making ideas feel impossible to ignore.</h1>
-          <p class="lead">I’m Sagrario, a Sacramento State public relations student with a minor in Studio Art. I’m building a career at the intersection of clear communication, memorable creative, and thoughtful audience connection.</p>
+          <div class="eyebrow">Communications &amp; creative portfolio</div>
+          <h1>Thoughtful stories.<br><em>A creative eye.</em></h1>
+          <p class="lead">I’m Sagrario Cuevas, a Public Relations student and Studio Art minor at Sacramento State, bringing a visual perspective to communication.</p>
           <div class="actions"><a class="button primary" href="#work">Explore my work</a><a class="button" href="Sagrario-Cuevas-resume-2026.pdf" download>Download résumé</a></div>
         </div>
-        <div class="portrait" aria-label="Abstract portfolio cover graphic"></div>
+        <div class="portrait" role="img" aria-label="Abstract Sagrario Cuevas monogram artwork"><span class="cover-top">Perspective / Practice</span><span class="cover-label">Where communication<br>meets creativity.</span></div>
       </section>
 
       <section id="about"><div class="section-grid"><h2>A communicator with a visual point of view.</h2><div><p class="intro">Marketing works best when strategy and craft are in the same room. My PR background helps me think about audiences, messaging, and relationships; my Studio Art minor helps me bring intention to the way a message looks, feels, and moves.</p><p class="intro">I’m currently looking for an entry-level marketing internship or opportunity where I can contribute, learn quickly, and help a team tell better stories.</p></div></div></section>
 
-      <section id="work"><div class="section-grid"><h2>Work in progress.</h2><div><p class="intro">This portfolio is ready for your strongest class projects, campaigns, social content, design work, and writing samples. Add one project per card as you build your collection.</p><div class="cards"><article class="card"><span class="tag">01 · Campaign</span><h3>Campaign strategy</h3><p>A brief, audience insight, concept, and the creative choices that brought the idea to life.</p></article><article class="card"><span class="tag">02 · Content</span><h3>Social & digital content</h3><p>Posts, captions, calendars, or short-form content that show your voice and attention to audience.</p></article><article class="card"><span class="tag">03 · Writing</span><h3>PR writing</h3><p>Press materials, pitches, feature writing, newsletters, or messaging that makes information clear.</p></article><article class="card"><span class="tag">04 · Visual</span><h3>Studio art & design</h3><p>Selected visual work that shows composition, concept development, and a distinct point of view.</p></article></div></div></div></section>
+      <section id="work" aria-labelledby="photos-title"><div class="section-head"><div><div class="eyebrow">01 / Behind &amp; in front of the lens</div><h2 id="photos-title">Photo <em>stories.</em></h2></div><p>My photo shoot work spans photography, modeling, styling, and creative direction. Selected images are coming soon.</p></div>
+      <!-- Replace the labeled slots with supplied images, descriptive alt text, and shoot credits. -->
+      <div class="photo-grid"><figure><div class="media-slot photo-slot"><div class="slot-top"><span>Photography / 01</span><span>Coming soon</span></div><div class="slot-center">A story<br>in every frame.</div><div class="slot-bottom">Photo shoot gallery</div></div><figcaption><span>Photo story No. 01</span><small>Images forthcoming</small></figcaption></figure><figure><div class="media-slot photo-slot"><div class="slot-top"><span>02</span><span>Coming soon</span></div><div class="slot-center">The details.<br>The feeling.</div><div class="slot-bottom">Photo shoot gallery</div></div><figcaption><span>Photo story No. 02</span><small>Images forthcoming</small></figcaption></figure><figure><div class="media-slot photo-slot"><div class="slot-top"><span>03</span><span>Coming soon</span></div><div class="slot-center">A different<br>perspective.</div><div class="slot-bottom">Photo shoot gallery</div></div><figcaption><span>Photo story No. 03</span><small>Images forthcoming</small></figcaption></figure></div></section>
+      <section id="videos" aria-labelledby="video-title"><div class="section-head"><div><div class="eyebrow">02 / Stories in motion</div><h2 id="video-title">Beyond the <em>still.</em></h2></div><p>A space for moving images and visual storytelling. Two video selections will be featured here.</p></div>
+      <!-- Replace slots with accessible video controls or titled embeds when media is supplied. -->
+      <div class="video-grid"><article><div class="media-slot video-slot"><div class="slot-top"><span>Motion / 01</span><span>Coming soon</span></div><div class="slot-center">Stories in motion.</div><div class="slot-bottom">Video selection</div></div><h3>Video No. 01</h3><p>Film and project details forthcoming.</p></article><article><div class="media-slot video-slot"><div class="slot-top"><span>Motion / 02</span><span>Coming soon</span></div><div class="slot-center">Another point of view.</div><div class="slot-bottom">Video selection</div></div><h3>Video No. 02</h3><p>Film and project details forthcoming.</p></article></div></section>
 
       <section><div class="section-grid"><h2>Experience & education.</h2><div class="timeline"><div class="row"><div class="date">Education</div><div><h3>California State University, Sacramento</h3><p>Public Relations major · Studio Art minor</p></div></div><div class="row"><div class="date">Next chapter</div><div><h3>Marketing internship</h3><p>Seeking an entry-level opportunity to support campaigns, content, communications, and creative problem-solving.</p></div></div></div></div></section>
 
-      <section id="contact"><div class="contact"><div><div class="eyebrow" style="color:var(--sage)">Start a conversation</div><h2>Have a project, internship, or idea in mind?</h2></div><a class="button" href="#top">Add your contact link</a></div></section>
+      <section id="contact"><div class="contact"><div><div class="eyebrow" style="color:var(--sage)">Looking ahead</div><h2>Good stories start<br>with a connection.</h2><p>Interested in working together? My résumé includes my experience and contact details.</p></div><a class="button" href="Sagrario-Cuevas-resume-2026.pdf">View my résumé &nearr;</a></div></section>
     </main>
     <footer><span>© 2026 Sagrario Cuevas</span><span>Built with curiosity and intention.</span></footer>
   </div>
